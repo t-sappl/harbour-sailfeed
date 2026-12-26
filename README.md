@@ -86,6 +86,16 @@ On the sign-in page enter the address of your Nextcloud and choose **Sign in wit
 devel-su pkcon install-local harbour-sailfeed-*.rpm
 ```
 
+You can also use [Harpoon](https://github.com/JuhaniLehtimaeki/Harpoon), which
+installs apps straight from their releases and keeps them up to date. In
+Harpoon, choose "Add app" and scan this code, or enter
+`https://github.com/t-sappl/harbour-sailfeed`.
+
+<img src="screenshots/add-to-harpoon.png" alt="QR code to add Sailfeed to Harpoon" width="180">
+
+Take updates from one place only, OpenRepos or Harpoon, so the two do not replace
+each other's package.
+
 ## Permissions
 
 Sailfeed runs sandboxed (Sailjail) and only asks for:
