@@ -153,6 +153,6 @@ First public release.
 - Settings backup in your own Nextcloud files
 - Portrait and landscape; English and German
 
-## Screenshots (in `screenshots/`, retaken 17 Nov for 1.4.0, 1080 × 2378 px; also shown in the README)
+## Screenshots (retaken 17 Nov for 1.4.0; upload the 1080 × 2378 px originals from `screenshots/store-screenshots-1080/`, kept locally; `screenshots/` has 540 px copies for the README)
 
 Upload in this order (as in the README): `article-list.png`, `feeds.png`, `preview.png`, `reader.png`, `original.png`, `search.png`, `bookmarks.png`, `subscribe.png`, `feed-settings.png`, `settings-list.png`, `opml.png`.
